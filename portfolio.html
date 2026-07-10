@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Portfolio | We Clean We Repair Tampa</title>
+  <meta name="description" content="See our work. We Clean We Repair portfolio of residential and commercial cleaning and handyman projects across Tampa Bay.">
+  <link rel="canonical" href="https://wecleanwerepair.com/portfolio.html">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="We Clean We Repair">
+  <meta property="og:title" content="Portfolio | We Clean We Repair Tampa">
+  <meta property="og:description" content="See our work. We Clean We Repair portfolio of residential and commercial cleaning and handyman projects across Tampa Bay.">
+  <meta property="og:url" content="https://wecleanwerepair.com/portfolio.html">
+  <meta property="og:image" content="https://wecleanwerepair.com/images/og-image.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="stylesheet" href="css/styles.css">
+  <link rel="icon" type="image/svg+xml" href="images/logo.svg">
+  <style>
+    .portfolio-filter {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 12px;
+      margin: 36px 0 48px;
+    }
+    .filter-btn {
+      padding: 10px 22px;
+      font-family: var(--font-head);
+      font-size: 0.95rem;
+      letter-spacing: 0.06em;
+      border: 2px solid var(--sky);
+      background: var(--white);
+      color: var(--dark-green);
+      border-radius: 50px;
+      cursor: pointer;
+      transition: background 0.15s, color 0.15s;
+    }
+    .filter-btn.active,
+    .filter-btn:hover { background: var(--sky); color: var(--white); }
+  </style>
+</head>
+<body>
+
+<!-- ════════════════ HEADER ════════════════ -->
+<header class="site-header" role="banner">
+  <div class="header-inner">
+    <a class="logo-link" href="index.html" aria-label="We Clean We Repair Home">
+      <img src="images/logo.svg" alt="We Clean We Repair logo">
+      <span class="logo-wordmark">WE CLEAN<br>WE REPAIR</span>
+    </a>
+    <a class="call-link" href="tel:7277775769">QUESTIONS? CALL NOW 727&#8209;777&#8209;5769</a>
+    <nav class="main-nav" aria-label="Main navigation">
+      <button class="nav-toggle" aria-expanded="false" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+      <ul class="nav-list" role="list">
+        <li><a href="index.html">Home</a></li>
+        <li class="has-dropdown">
+          <a href="#" aria-haspopup="true">Services</a>
+          <ul class="dropdown" role="list">
+            <li><a href="cleaning.html">Cleaning</a></li>
+            <li><a href="handyman.html">Handyman</a></li>
+          </ul>
+        </li>
+        <li class="active"><a href="portfolio.html">Portfolio</a></li>
+        <li><a href="about.html">About Us</a></li>
+        <li><a href="contact.html">Contact Us</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<a href="tel:7277775769" class="float-call" aria-label="Call 727-777-5769">
+  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.6 10.8c1.4 2.8 3.8 5.1 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1-9.4 0-17-7.6-17-17 0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.6.1.3 0 .7-.2 1L6.6 10.8z"/></svg>
+</a>
+
+<main class="page-content">
+
+<!-- ════════════════ PAGE HERO ════════════════ -->
+<section class="page-hero" aria-label="Portfolio">
+  <div class="container">
+    <span class="section-label" style="color:rgba(255,255,255,0.7);">OUR WORK</span>
+    <h1>Portfolio</h1>
+    <p>A look at the properties we have transformed. Real results from a team that takes pride in every detail.</p>
+  </div>
+</section>
+
+<!-- ════════════════ GALLERY ════════════════ -->
+<section class="portfolio-section" aria-label="Project gallery">
+  <div class="container">
+    <div class="text-center">
+      <span class="section-label">PROJECT GALLERY</span>
+      <h2 style="color: var(--dark-green);">Recent Projects</h2>
+    </div>
+
+    <div class="portfolio-grid">
+
+      <!-- Portfolio items — replace placeholder divs with real <img> tags as photos become available -->
+      <!-- Image file names are clearly labeled for easy swapping -->
+
+      <article class="portfolio-item">
+        <img src="images/portfolio/portfolio-1.jpg"
+          alt="Luxury residential living room after deep cleaning"
+          onerror="this.style.display='none'; this.nextElementSibling.style.display='flex'">
+        <div class="portfolio-placeholder" style="display:none">
+          <span class="ph-icon">🏠</span>
+          <span>portfolio-1.jpg</span>
+          <span style="font-size:.8rem; opacity:.6;">Residential Deep Clean</span>
+        </div>
+        <div class="portfolio-overlay"><span>Residential Deep Clean</span></div>
+      </article>
+
+      <article class="portfolio-item">
+        <img src="images/portfolio/portfolio-2.jpg"
+          alt="Vacation rental property after professional turnover cleaning"
+          onerror="this.style.display='none'; this.nextElementSibling.style.display='flex'">
+        <div class="portfolio-placeholder" style="display:none">
+          <span class="ph-icon">🏖️</span>
+          <span>portfolio-2.jpg</span>
+          <span style="font-size:.8rem; opacity:.6;">Vacation Rental Turnover</span>
+        </div>
+        <div class="portfolio-overlay"><span>Vacation Rental Turnover</span></div>
+      </article>
+
+      <article class="portfolio-item">
+        <img src="images/portfolio/portfolio-3.jpg"
+          alt="Post-construction cleanup completed"
+          onerror="this.style.display='none'; this.nextElementSibling.style.display='flex'">
+        <div class="portfolio-placeholder" style="display:none">
+          <span class="ph-icon">🔨</span>
+          <span>portfolio-3.jpg</span>
+          <span style="font-size:.8rem; opacity:.6;">Post-Construction Clean</span>
+        </div>
+        <div class="portfolio-overlay"><span>Post-Construction Clean</span></div>
+      </article>
+
+      <article class="portfolio-item">
+        <img src="images/portfolio/portfolio-4.jpg"
+          alt="Move-out cleaning completed"
+          onerror="this.style.display='none'; this.nextElementSibling.style.display='flex'">
+        <div class="portfolio-placeholder" style="display:none">
+          <span class="ph-icon">📦</span>
+          <span>portfolio-4.jpg</span>
+          <span style="font-size:.8rem; opacity:.6;">Move-Out Cleaning</span>
+        </div>
+        <div class="portfolio-overlay"><span>Move-Out Cleaning</span></div>
+      </article>
+
+      <article class="portfolio-item">
+        <img src="images/portfolio/portfolio-5.jpg"
+          alt="Office commercial cleaning project"
+          onerror="this.style.display='none'; this.nextElementSibling.style.display='flex'">
+        <div class="portfolio-placeholder" style="display:none">
+          <span class="ph-icon">🏢</span>
+          <span>portfolio-5.jpg</span>
+          <span style="font-size:.8rem; opacity:.6;">Commercial Office Clean</span>
+        </div>
+        <div class="portfolio-overlay"><span>Commercial Office Clean</span></div>
+      </article>
+
+      <article class="portfolio-item">
+        <img src="images/portfolio/portfolio-6.jpg"
+          alt="Handyman fixture installation and property maintenance"
+          onerror="this.style.display='none'; this.nextElementSibling.style.display='flex'">
+        <div class="portfolio-placeholder" style="display:none">
+          <span class="ph-icon">🔧</span>
+          <span>portfolio-6.jpg</span>
+          <span style="font-size:.8rem; opacity:.6;">Handyman Maintenance</span>
+        </div>
+        <div class="portfolio-overlay"><span>Handyman Maintenance</span></div>
+      </article>
+
+      <article class="portfolio-item">
+        <img src="images/portfolio/portfolio-7.jpg"
+          alt="Property restored after an event with after party cleaning"
+          onerror="this.style.display='none'; this.nextElementSibling.style.display='flex'">
+        <div class="portfolio-placeholder" style="display:none">
+          <span class="ph-icon">🎉</span>
+          <span>portfolio-7.jpg</span>
+          <span style="font-size:.8rem; opacity:.6;">After Party Cleanup</span>
+        </div>
+        <div class="portfolio-overlay"><span>After Party Cleanup</span></div>
+      </article>
+
+      <article class="portfolio-item">
+        <img src="images/portfolio/portfolio-8.jpg"
+          alt="Furniture professionally assembled in a client home"
+          onerror="this.style.display='none'; this.nextElementSibling.style.display='flex'">
+        <div class="portfolio-placeholder" style="display:none">
+          <span class="ph-icon">🪑</span>
+          <span>portfolio-8.jpg</span>
+          <span style="font-size:.8rem; opacity:.6;">Furniture Assembly</span>
+        </div>
+        <div class="portfolio-overlay"><span>Furniture Assembly</span></div>
+      </article>
+
+      <article class="portfolio-item">
+        <img src="images/portfolio/portfolio-9.jpg"
+          alt="New light fixture installed as part of a property upgrade"
+          onerror="this.style.display='none'; this.nextElementSibling.style.display='flex'">
+        <div class="portfolio-placeholder" style="display:none">
+          <span class="ph-icon">💡</span>
+          <span>portfolio-9.jpg</span>
+          <span style="font-size:.8rem; opacity:.6;">Fixture Upgrade</span>
+        </div>
+        <div class="portfolio-overlay"><span>Fixture Upgrade</span></div>
+      </article>
+
+    </div>
+  </div>
+</section>
+
+<!-- ════════════════ CTA ════════════════ -->
+<section class="cta-banner" aria-label="Get started">
+  <div class="container">
+    <h2>Ready for Results Like These?</h2>
+    <p>Get a free estimate and let us transform your property.</p>
+    <a href="contact.html#estimate" class="btn btn-outline-white">GET AN ESTIMATE</a>
+  </div>
+</section>
+
+</main>
+
+<!-- ════════════════ FOOTER ════════════════ -->
+<footer class="site-footer" role="contentinfo">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-logo">
+        <img src="images/logo.svg" alt="We Clean We Repair">
+        <div class="footer-brand">WE CLEAN WE REPAIR</div>
+        <p class="footer-eco">Eco-friendly cleaning products available upon request</p>
+      </div>
+      <div class="footer-links-grid">
+        <div class="footer-col">
+          <h4>CLEANING SERVICES</h4>
+          <ul>
+            <li><a href="cleaning.html">Residential</a></li>
+            <li><a href="cleaning.html">Move-In / Out</a></li>
+            <li><a href="cleaning.html">Post-Construction</a></li>
+            <li><a href="cleaning.html">After Party</a></li>
+            <li><a href="cleaning.html">Vacation Rental</a></li>
+            <li><a href="cleaning.html">Deep Cleaning</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>HANDYMAN SERVICES</h4>
+          <ul>
+            <li><a href="handyman.html">Maintenance</a></li>
+            <li><a href="handyman.html">Assembly</a></li>
+            <li><a href="handyman.html">Fixtures</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>COMPANY</h4>
+          <ul>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="portfolio.html">Portfolio</a></li>
+            <li><a href="contact.html">Contact Us</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-social">
+        <h4>FOLLOW US</h4>
+        <div class="social-icons">
+          <a href="#" class="social-icon" aria-label="Facebook"><svg viewBox="0 0 24 24"><path d="M18 2h-3a5 5 0 00-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 011-1h3z"/></svg></a>
+          <a href="#" class="social-icon" aria-label="Instagram"><svg viewBox="0 0 24 24"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><circle cx="12" cy="12" r="4" fill="var(--dark-green)"/></svg></a>
+          <a href="#" class="social-icon" aria-label="TikTok"><svg viewBox="0 0 24 24"><path d="M19.59 6.69a4.83 4.83 0 01-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 01-2.88 2.5 2.89 2.89 0 01-2.89-2.89 2.89 2.89 0 012.89-2.89c.28 0 .54.04.79.1V9.01a6.32 6.32 0 00-.79-.05 6.34 6.34 0 00-6.34 6.34 6.34 6.34 0 006.34 6.34 6.34 6.34 0 006.33-6.34V8.69a8.24 8.24 0 004.82 1.56V6.78a4.85 4.85 0 01-1.05-.09z"/></svg></a>
+          <a href="#" class="social-icon" aria-label="Yelp"><svg viewBox="0 0 24 24"><path d="M12 2l2.9 6.3 6.9.8-5.1 4.7 1.4 6.8L12 17.3 5.9 20.6l1.4-6.8L2.2 9.1l6.9-.8z"/></svg></a>
+        </div>
+        <a href="privacy.html" class="footer-privacy">Privacy Policy</a>
+      </div>
+    </div>
+    <div class="footer-bottom">&copy; 2026 We Clean We Repair. All rights reserved. Tampa Bay, FL.</div>
+  </div>
+</footer>
+
+<script src="js/main.js"></script>
+</body>
+</html>
