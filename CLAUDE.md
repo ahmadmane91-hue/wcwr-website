@@ -75,3 +75,17 @@ code-review checklist before declaring any change done. The master behavior
 rules behind them live in `claude-config/CLAUDE.md`; `claude-config/` also
 holds the installer that applies the same standards user-wide
 (see `claude-config/README.md`).
+
+### Installing the user-level standards (on request)
+
+The `claude-config/` folder ships a user-level copy of these standards
+meant to live in the user's `.claude` directory so they apply to all
+projects, not just this repo. When the user asks to install, apply, or
+sync the standards pack (any phrasing to that effect), do the whole job
+for them: run `claude-config\install.cmd` on Windows or
+`sh claude-config/install.sh` elsewhere. The installers create
+timestamped backups of anything they replace and append the agent
+Reasoning Standards sections exactly once, so rerunning is safe.
+Afterwards, tell the user in one line what was installed. A current
+install is recognizable by the marker line `Quality Standards Pack v`
+in the user-level CLAUDE.md.

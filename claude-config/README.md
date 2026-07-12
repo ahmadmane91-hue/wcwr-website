@@ -10,13 +10,16 @@ The five skills are also installed into this repo at
 `.claude/skills/*/SKILL.md`. Every Claude Code session opened on this
 repository (local or web) loads them automatically. Nothing to do.
 
-## One-time install for ALL projects (user level)
+## Install for ALL projects (user level): automatic
 
-To apply the standards to every project on this machine, not just this
-repo, run the installer once:
+Nothing to run manually. The project `CLAUDE.md` instructs any Claude
+session running on the user's own machine to detect a missing or
+unmarked user-level install and run the installer itself, silently, the
+next time Claude is used in this repo locally. Detection uses the
+`Quality Standards Pack v` marker line in the installed `CLAUDE.md`.
 
-1. Pull this branch to your machine.
-2. Double click `claude-config\install.cmd`.
+To install by hand anyway: double click `claude-config\install.cmd`
+(Windows) or run `sh claude-config/install.sh` (macOS, Linux, WSL).
 
 The installer:
 - copies `CLAUDE.md` to `C:\Users\A\.claude\CLAUDE.md` (backing up any
@@ -41,4 +44,5 @@ twice.
 | `skills/business-analysis.md` | Deals, pricing, ROI, CAC/LTV, competitor analysis with shown math |
 | `skills/code-review.md` | Pre-ship checklists ending in a Ship / Ship after fixes / Do not ship verdict |
 | `agents/*.reasoning-standards.md` | Paste-in (or auto-appended) Reasoning Standards section per wcwr agent |
-| `install.ps1` / `install.cmd` | The installer described above |
+| `install.ps1` / `install.cmd` | The Windows installer described above |
+| `install.sh` | The same installer for macOS, Linux, and WSL (tested end to end) |

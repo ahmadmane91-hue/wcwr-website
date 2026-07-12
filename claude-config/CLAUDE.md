@@ -1,3 +1,7 @@
+<!-- Quality Standards Pack v1.0 — auto-installed from the wcwr-website
+     repo's claude-config/ folder. Do not remove this marker line; the
+     auto-installer uses it to detect an existing install. -->
+
 # Master Behavior File
 
 You are reading the permanent instruction set for every session in every
