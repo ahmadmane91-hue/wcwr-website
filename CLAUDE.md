@@ -65,3 +65,13 @@ workspace root when adding image slots: placeholder in the site + prompt file
 
 No dashes or underscores in marketing copy — restructure the sentence instead.
 Applies to any new visible copy written for this site.
+
+## Quality Standards
+
+Project skills in `.claude/skills/` (web-development, debugging,
+marketing-copy, business-analysis, code-review) load automatically — read
+the matching skill in full before starting work it covers, and run the
+code-review checklist before declaring any change done. The master behavior
+rules behind them live in `claude-config/CLAUDE.md`; `claude-config/` also
+holds the installer that applies the same standards user-wide
+(see `claude-config/README.md`).
