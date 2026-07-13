@@ -62,6 +62,66 @@ Go to https://ads.google.com/local-services-ads and click Get Started. Have read
 
 ## 2. Google Search Campaign (launch day 1, runs while LSA is pending)
 
+### 2.0 FIRST: get out of Express mode and into Expert Mode
+
+**Read this before you touch anything in the campaign builder.** Google
+tries to funnel new advertisers into a simplified flow called Express, or
+Smart campaigns. You can tell you are in it when the web address contains
+`/express` or the builder asks friendly questions like "Where should
+people go after clicking your ad?" and never asks you for keywords. Do not
+build the campaign there.
+
+**Why Express/Smart is the wrong tool for you:**
+
+- No keyword control. Google decides which searches trigger your ad, and
+  it leans toward broad, cheap-to-serve traffic that burns budget.
+- No negative keywords. You cannot block the 57 money-wasting searches in
+  Section 2.3 (job seekers, "free," dental "deep cleaning," equipment
+  rental). In Express you pay for them.
+- No separate ad groups and no control over your headlines and
+  descriptions the way Section 2.4 lays them out.
+- Weak reporting. You cannot see the search terms that spent your money,
+  so you cannot improve.
+
+Express is fine for someone who wants to spend $10 a day and never look at
+it. You are running a real $75 a day launch off a tracked plan, so you
+need Expert Mode.
+
+**If you are on the screen that asks "Where should people go after
+clicking your ad?"** (the one you are looking at now): the correct answer
+on that screen is **"Your website,"** and change the address to
+`https://wecleanwerepair.com/contact.html` (not the homepage: the contact
+page is the only one with the estimate form, the phone number, and the $25
+offer together). BUT do not keep going in this flow. Get to Expert Mode
+first with the steps below, because everything after that screen in
+Express is the wrong builder.
+
+**How to switch to Expert Mode, click by click:**
+
+1. The fastest clean start: open this exact link in your browser while
+   signed in: `https://ads.google.com/aw/campaigns/new` . If it still
+   drops you into the Express questions, do step 2.
+2. Look at the very bottom of the campaign creation screen for a small
+   link that says **"Switch to Expert Mode"** (Google sometimes labels the
+   opposite path "Switch to Smart Mode," which tells you that you are
+   already in Expert; in that case you are fine, do not click it). Click
+   **Switch to Expert Mode**.
+3. If Google warns you that Expert Mode is for experienced advertisers,
+   confirm and continue. That warning is just Google steering you; the
+   blueprint makes you the experienced advertiser.
+4. You are now in the real builder. It will ask you to **choose an
+   objective** first. From here, follow Section 2.1 exactly: pick
+   "Create a campaign without a goal's guidance," then campaign type
+   **Search**.
+
+**If you already created an Express/Smart campaign by accident:** do not
+try to convert it (you cannot cleanly). Leave it paused or delete it:
+Campaigns, tick the box next to it, Edit, Pause. Then build the real one
+from Section 2.1. A paused empty campaign spends nothing.
+
+Once you are in Expert Mode and looking at the objective screen, continue
+below.
+
 ### 2.1 Campaign settings, click by click
 
 1. Sign in at https://ads.google.com. Click **Campaigns** in the left menu, then the blue **+** button, then **New campaign**.
@@ -81,7 +141,7 @@ Go to https://ads.google.com/local-services-ads and click Get Started. Have read
 Create exactly 4 ad groups. In Google Ads keyword entry: `[square brackets]` = exact match, `"quotes"` = phrase match. Enter each keyword on its own line exactly as shown, including the brackets or quotes.
 
 **Final URL for every ad in every ad group:** `https://wecleanwerepair.com/contact.html`
-Why: every ad below promises the $25 off first clean offer and a free estimate, and contact.html is the only page that shows the $25 offer, the estimate form, and the phone number together (verified against the live page files). Message match confirmed. Optional improvement flagged for later: add the $25 offer banner to cleaning.html too, then A/B test it as a landing page.
+Why: every ad below promises the $25 off first clean offer and a free estimate, and contact.html shows the $25 offer, the estimate form, and the phone number together (verified against the live page files). Message match confirmed. Note: cleaning.html now also carries the $25 offer strip, so it is a valid alternate landing page if you later want to A/B test sending the Deep Cleaning and Recurring ad groups to cleaning.html (more service detail) against contact.html (straight to the form). Keep contact.html as the default for now: fewer clicks to a booked lead.
 
 #### Ad group 1: Deep Cleaning
 
