@@ -1,0 +1,2 @@
+date,name,phone,source,service,quoted_amount,booked,job_date,revenue,review_asked,review_landed,recurring,notes
+2026-07-13,Example Jane,727-555-0100,google_ads,deep_clean,240,yes,2026-07-15,240,yes,yes,no,example row so you can see the format then delete it
